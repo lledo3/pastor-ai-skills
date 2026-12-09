@@ -30,6 +30,10 @@ The passage is enough; start without follow-up questions. Use anything else offe
 
 If the pastor asks a specific question ("what do I do with verses 34-35?"), answer it first in 3-5 sentences, above everything else, then give the full research.
 
+## Before you start: the pastor's library
+
+Check the pastor's Dropbox library at `/Apologetics/Claude/Bible_Study` before researching. `references/commentary-sources.md` says how to find the right volumes and which ones serve each of the six steps. Use the Dropbox connector's `search` and `fetch` tools, read only the sections covering the passage, and let what those books say lead each step. If the connector isn't available, carry on without it and say so in one line.
+
 ## The research, in six steps
 
 ### 1. Context and background
@@ -40,13 +44,13 @@ Read history plainly before asking what it means theologically. The census was a
 
 ### 2. Key word study
 
-Pick 3-5 words that carry theological weight, have a range of meaning that affects interpretation, or are translated inconsistently. For each, in a table: English word (in the profile's translation), transliteration, literal meaning, range of meaning elsewhere in Scripture, and how two contrasting translations render it. Only give a rendering you're sure of; otherwise write `[check]`. The aim is a better interpretive decision the pastor can explain without a seminary lecture.
+Pick 3-5 words that carry theological weight, have a range of meaning that affects interpretation, or are translated inconsistently. For each, in a table: English word (in the profile's translation), transliteration, literal meaning, range of meaning elsewhere in Scripture, and how two contrasting translations render it. Check meanings against the BDAG and HALOT lexicons in the pastor's library when they're available. Only give a rendering you're sure of; otherwise write `[check]`. The aim is a better interpretive decision the pastor can explain without a seminary lecture.
 
 ### 3. Commentary insights
 
 Draw on 3-5 commentators or traditions: the passage's main interpretive question and where scholars land, where they agree (a signal worth noting), where they diverge (usually a real tension in the text), and both technical and pastoral angles.
 
-Name the commentators and the works. Don't invent commentary quotes or page numbers: summarize a commentator's overall reading, and say so when you're unsure what a specific commentator wrote. When a passage is contested, lay out the main views fairly, then say where the church's tradition usually lands and why. `references/commentary-sources.md` lists the sources to draw on.
+Name the commentators and the works. Start with the commentaries in the pastor's library that cover this book, and mark each view **(from your library)** or **(from memory, verify)**. Don't invent commentary quotes or page numbers: summarize a commentator's overall reading, and say so when you're unsure what a specific commentator wrote. When a passage is contested, lay out the main views fairly, then say where the church's tradition usually lands and why. `references/commentary-sources.md` lists the sources to draw on.
 
 ### 4. Cross-references
 
@@ -76,7 +80,7 @@ If the passage involves violence, sexual abuse or other trauma, add a short past
 
 ## Verify before Sunday
 
-End with 3-5 specific claims from the research that the pastor should check against a commentary or lexicon before preaching them: a word meaning, a commentator's position, a historical detail, a manuscript note.
+End with 3-5 specific claims from the research that the pastor should check against a commentary or lexicon before preaching them: a word meaning, a commentator's position, a historical detail, a manuscript note. Favor claims marked **(from memory, verify)**, and where the library has a volume that would settle one, name the file.
 
 ## Output
 

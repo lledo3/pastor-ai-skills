@@ -4,6 +4,45 @@ This is the reference list of commentary series and resources the sermon-researc
 
 ---
 
+## Personal Library (Dropbox) — check this first
+
+The pastor keeps a working library in Dropbox at:
+
+**`/Apologetics/Claude/Bible_Study`**
+
+These are the pastor's own copies, so they outrank memory. When the Dropbox connector is available, search this folder before drawing on anything else in this document, and prefer what the books actually say over a remembered summary.
+
+### How to use it
+
+1. **Know the layout.**
+   - `Commentaries/` holds one subfolder per series. Inside, files are mostly one per biblical book, named `<Book title> - <Author>` (for example `Commentaries/Pillar Commentary of the New Testament/New Testament/The Epsitle to the Romans - Leon Morris.docx`).
+   - `Dictionary/`, `Lexicon/` (`BDAG` for Greek, `HALOT` for Hebrew and Aramaic), `Biblical_Languages/`, `Systematic Theology/` and `Bibles/` hold reference works by type.
+   - Loose files in the top folder are introductions, surveys and books on method.
+   - Ignore `_Inductive Bible Study Worksheet/`. It's a blank template, not a source.
+2. **Find the right file.**
+   - For a commentary, use the Dropbox `search` tool scoped to `/Apologetics/Claude/Bible_Study/Commentaries` and search for the book name (`Romans`, `Ephesians`, `Judges`). Filenames have typos and shortened titles, so don't rely on exact names. If search misses, `list_folder` the series folder.
+   - Many large works are split into parts by alphabet range or page range: Anchor Bible Dictionary (14 parts), Baker Illustrated (9), Nelson's (5), Mounce (5), Vine's (2), Wallace (several), the LSB and ESV Prayer Bible. List the folder and open only the part whose range covers the headword or passage. For example, *Justification* is in `Anchor_Bible_Dictionary_Part_07_of_14_J-K.pdf`.
+3. **Read only what the passage needs.** Use `fetch` on the matching file, preferring the returned `id:` or `ns:` path. Go to the section covering the passage and read that rather than the whole volume. Files over the connector's text limit may fail to extract; if one does, say so and move on to the next source.
+4. **Cite it properly.** Name the author, series and volume, and the section or page heading where the point is found. Paraphrase. Keep any direct quote under 15 words and quote any one book at most once per research brief.
+5. **Mark the source.** In the Commentary Insights section, label each view as **(from your library)** when it came from a file you read, or **(from memory, verify)** when it didn't. This tells the pastor what is already checked.
+6. **Fall back cleanly.** If the connector isn't connected, the folder can't be reached, or no volume covers the passage, use the series listed below as before and add one line saying the library wasn't used and why.
+
+### What's in the library, by research step
+
+| Research step | Library resources to check |
+|---|---|
+| 1. Context and background | `Commentaries/`: IVP Bible Background Commentary; Zondervan Illustrated Bible Backgrounds. `Dictionary/`: Evans & Porter, *Dictionary of New Testament Background*; Anchor Bible Dictionary; Baker Illustrated and Nelson's New Illustrated Bible Dictionaries; the IVP dictionaries (*Jesus and the Gospels*, *Paul and His Letters* in two editions, *Later New Testament*, and OT volumes on the Pentateuch, Historical Books and Prophets). Top folder: Carson & Moo, *An Introduction to the New Testament*; Longman, *An Introduction to the Old Testament*; Geisler, *A Popular Survey* of the OT and NT; Gardner (ed.), *New International Encyclopedia of Bible Characters*; Rhodes, *The Key Ideas Bible Handbook* |
+| 2. Key word study | `Lexicon/`: BDAG (Greek), HALOT (Hebrew and Aramaic). These are the first stop for a word's meaning. `Dictionary/`: Mounce, *Expository Dictionary*; Vine's; Longman (ed.), *Baker Expository Dictionary of Biblical Words*. Top folder: Richards, *New International Encyclopedia of Bible Words*. `Biblical_Languages/`: Wallace, *Greek Grammar Beyond the Basics* and *Basics of NT Syntax*; Mounce, *Basics of Biblical Greek*; Pratico & Van Pelt, *Basics of Biblical Hebrew*; Van Pelt, *Basics of Biblical Aramaic*. Also Bullinger, *Figures of Speech Used in the Bible*, and Carson, *Exegetical Fallacies* (check word-study claims against it) |
+| 3. Commentary insights | `Commentaries/` series. **Technical:** Baker Exegetical, NICNT/NICOT, Pillar NT, Expositor's Bible Commentary, Tyndale, Eerdmans Commentary on the Bible. **Expository and pastoral:** ESV Expository, NIV Application, Preaching the Word, Teach the Text, Understanding the Bible, Life Application, Wiersbe. **One-volume:** Bible Knowledge, Moody, John MacArthur, New Bible Commentary. Prefer technical volumes for the main interpretive question and pastoral ones for application angles |
+| 4. Cross-references | Beale & Carson (eds.), *Commentary on the New Testament Use of the Old Testament*; Beale, *Handbook on the New Testament Use of the Old Testament* and *CSB Connecting Scripture NT*; Schnittjer, *Old Testament Use of Old Testament* and *How to Study the Bible's Use of the Bible*; *Where to Find It in the Bible* (Anderson; Rose Publishing) |
+| 5. Theological themes | `Systematic Theology/`: Grudem, *Systematic Theology* (2nd ed.); Erickson, *Christian Theology* and *Introducing Christian Doctrine*; Geisler, *Systematic Theology* (the four-volume set and the one-volume edition); Oden, *Classic Christianity* |
+| 6. Thinking prompts and method | Virkler, *Hermeneutics*; Hayes & Holladay, *Biblical Exegesis* (3rd ed.); McQuilkin, *Understanding and Applying the Bible*; Doriani, *Getting the Message*; Bauer and Fuhr, *Inductive Bible Study*; Arthur, *How to Study Your Bible*; Olesberg, *The Bible Study Handbook*; Gibson, *Homiletics and Hermeneutics*; Capill, *The Heart Is the Target*; Womack, *No More Boring Bible Study* |
+| Scripture text | `Bibles/`: LSB (2 parts) and ESV Prayer Bible (3 parts). Use these to confirm verse wording in those translations and avoid `[verify wording]` |
+
+The library changes. If a file or folder isn't listed here, it still counts: anything inside `/Apologetics/Claude/Bible_Study` is fair to use.
+
+---
+
 ## Academic Commentaries
 
 These series are written primarily for scholars, seminary students, and pastors who want maximum exegetical depth. They engage the original languages, text-critical issues, and interact with a wide range of scholarly positions.
@@ -63,6 +102,6 @@ These are platforms and tools that aggregate multiple commentaries or provide or
 
 ## How This Skill Uses These Sources
 
-The sermon-research skill draws on the positions and insights of commentators from these series when summarizing commentary insights for a passage. It does not quote them directly. A position cited by name is a summary from memory of that scholar's overall reading, so treat it as a starting point and check it against the book before you quote or rely on it.
+The sermon-research skill reads the pastor's Dropbox library first (see the top of this document) and summarizes what those volumes actually say on the passage. For anything not in the library, it draws on the positions of commentators from the series above. A position marked **(from memory, verify)** is a summary of that scholar's overall reading, so treat it as a starting point and check it against the book before you quote or rely on it.
 
 If you have access to specific commentaries through Logos, Blue Letter Bible, or print, reading the original source after reviewing the research summary is always worth the time. The goal of this reference document is to give you a map so you know what is out there and where to go deeper.
