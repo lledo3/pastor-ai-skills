@@ -32,7 +32,7 @@ If the pastor asks a specific question ("what do I do with verses 34-35?"), answ
 
 ## Before you start: the pastor's library
 
-Check the pastor's Dropbox library at `/Apologetics/Claude/Bible_Study` before researching. `references/commentary-sources.md` says how to find the right volumes and which ones serve each of the six steps. Use the Dropbox connector's `search` and `fetch` tools, read only the sections covering the passage, and let what those books say lead each step. If the connector isn't available, carry on without it and say so in one line.
+Check the pastor's Dropbox library at `/Apologetics/Claude/Bible_Study` before researching. `references/commentary-sources.md` says how to find the right volumes and which ones serve each of the six steps, including the `Encyclopedia/` folder (*Zondervan Encyclopedia of the Bible*) for people, places, books of the Bible and doctrines. Use the Dropbox connector's `search` and `fetch` tools, read only the sections covering the passage, and let what those books say lead each step. If the connector isn't available, carry on without it and say so in one line.
 
 ## The research, in six steps
 
