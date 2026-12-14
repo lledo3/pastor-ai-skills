@@ -17,12 +17,13 @@ These are the pastor's own copies, so they outrank memory. When the Dropbox conn
 1. **Know the layout.**
    - `Commentaries/` holds one subfolder per series. Inside, files are mostly one per biblical book, named `<Book title> - <Author>` (for example `Commentaries/Pillar Commentary of the New Testament/New Testament/The Epsitle to the Romans - Leon Morris.docx`).
    - `Dictionary/`, `Lexicon/` (`BDAG` for Greek, `HALOT` for Hebrew and Aramaic), `Biblical_Languages/`, `Systematic Theology/` and `Bibles/` hold reference works by type.
+   - Three whole-Bible commentaries in `Commentaries/` are split into parts by book range rather than one file per book: *The Preacher's Commentary*, *Believer's Bible Commentary* and *Africa Bible Commentary*. See "The split whole-Bible commentaries" below.
    - `Encyclopedia/` holds the *Zondervan Encyclopedia of the Bible* (revised edition, Moisés Silva, gen. ed.; 5 vols.), split into 24 PDFs. See "The Encyclopedia folder" below.
    - Loose files in the top folder are introductions, surveys and books on method.
    - Ignore `_Inductive Bible Study Worksheet/`. It's a blank template, not a source.
 2. **Find the right file.**
    - For a commentary, use the Dropbox `search` tool scoped to `/Apologetics/Claude/Bible_Study/Commentaries` and search for the book name (`Romans`, `Ephesians`, `Judges`). Filenames have typos and shortened titles, so don't rely on exact names. If search misses, `list_folder` the series folder.
-   - Many large works are split into parts by alphabet range or page range: Anchor Bible Dictionary (14 parts), Baker Illustrated (9), Nelson's (5), Mounce (5), Vine's (2), Wallace (several), the Zondervan Encyclopedia (24 parts), the LSB and ESV Prayer Bible. List the folder and open only the part whose range covers the headword or passage. For example, *Justification* is in `Anchor_Bible_Dictionary_Part_07_of_14_J-K.pdf`.
+   - Many large works are split into parts by alphabet range or page range: Anchor Bible Dictionary (14 parts), Baker Illustrated (9), Nelson's (5), Mounce (5), Vine's (2), Wallace (several), the Zondervan Encyclopedia (24 parts), The Preacher's Commentary (9), Believer's Bible Commentary (7), Africa Bible Commentary (3), the LSB and ESV Prayer Bible. List the folder and open only the part whose range covers the headword or passage. For example, *Justification* is in `Anchor_Bible_Dictionary_Part_07_of_14_J-K.pdf`.
 3. **Read only what the passage needs.** Use `fetch` on the matching file, preferring the returned `id:` or `ns:` path. Go to the section covering the passage and read that rather than the whole volume. Files over the connector's text limit may fail to extract; if one does, say so and move on to the next source.
 4. **Cite it properly.** Name the author, series and volume, and the section or page heading where the point is found. Paraphrase. Keep any direct quote under 15 words and quote any one book at most once per research brief.
 5. **Mark the source.** In the Commentary Insights section, label each view as **(from your library)** when it came from a file you read, or **(from memory, verify)** when it didn't. This tells the pastor what is already checked.
@@ -34,11 +35,51 @@ These are the pastor's own copies, so they outrank memory. When the Dropbox conn
 |---|---|
 | 1. Context and background | `Commentaries/`: IVP Bible Background Commentary; Zondervan Illustrated Bible Backgrounds. `Dictionary/`: Evans & Porter, *Dictionary of New Testament Background*; Anchor Bible Dictionary; Baker Illustrated and Nelson's New Illustrated Bible Dictionaries; the IVP dictionaries (*Jesus and the Gospels*, *Paul and His Letters* in two editions, *Later New Testament*, and OT volumes on the Pentateuch, Historical Books and Prophets). Top folder: Carson & Moo, *An Introduction to the New Testament*; Longman, *An Introduction to the Old Testament*; Geisler, *A Popular Survey* of the OT and NT; Gardner (ed.), *New International Encyclopedia of Bible Characters*; Rhodes, *The Key Ideas Bible Handbook*. `Encyclopedia/`: *Zondervan Encyclopedia of the Bible* for any person, place, book of the Bible, custom or historical setting in the passage |
 | 2. Key word study | `Lexicon/`: BDAG (Greek), HALOT (Hebrew and Aramaic). These are the first stop for a word's meaning. `Dictionary/`: Mounce, *Expository Dictionary*; Vine's; Longman (ed.), *Baker Expository Dictionary of Biblical Words*. Top folder: Richards, *New International Encyclopedia of Bible Words*. `Biblical_Languages/`: Wallace, *Greek Grammar Beyond the Basics* and *Basics of NT Syntax*; Mounce, *Basics of Biblical Greek*; Pratico & Van Pelt, *Basics of Biblical Hebrew*; Van Pelt, *Basics of Biblical Aramaic*. Also Bullinger, *Figures of Speech Used in the Bible*, and Carson, *Exegetical Fallacies* (check word-study claims against it) |
-| 3. Commentary insights | `Commentaries/` series. **Technical:** Baker Exegetical, NICNT/NICOT, Pillar NT, Expositor's Bible Commentary, Tyndale, Eerdmans Commentary on the Bible. **Expository and pastoral:** ESV Expository, NIV Application, Preaching the Word, Teach the Text, Understanding the Bible, Life Application, Wiersbe. **One-volume:** Bible Knowledge, Moody, John MacArthur, New Bible Commentary. Prefer technical volumes for the main interpretive question and pastoral ones for application angles |
+| 3. Commentary insights | `Commentaries/` series. **Technical:** Baker Exegetical, NICNT/NICOT, Pillar NT, Expositor's Bible Commentary, Tyndale, Eerdmans Commentary on the Bible. **Expository and pastoral:** ESV Expository, NIV Application, Preaching the Word, The Preacher's Commentary, Teach the Text, Understanding the Bible, Life Application, Wiersbe. **One-volume:** Bible Knowledge, Moody, John MacArthur, New Bible Commentary, Believer's Bible Commentary, Africa Bible Commentary. Prefer technical volumes for the main interpretive question and pastoral ones for application angles. Africa Bible Commentary adds a non-Western reading that often sees what Western commentaries miss (family, community, honor, spiritual powers) |
 | 4. Cross-references | Beale & Carson (eds.), *Commentary on the New Testament Use of the Old Testament*; Beale, *Handbook on the New Testament Use of the Old Testament* and *CSB Connecting Scripture NT*; Schnittjer, *Old Testament Use of Old Testament* and *How to Study the Bible's Use of the Bible*; *Where to Find It in the Bible* (Anderson; Rose Publishing) |
 | 5. Theological themes | `Systematic Theology/`: Grudem, *Systematic Theology* (2nd ed.); Erickson, *Christian Theology* and *Introducing Christian Doctrine*; Geisler, *Systematic Theology* (the four-volume set and the one-volume edition); Oden, *Classic Christianity*. `Encyclopedia/`: the Zondervan Encyclopedia's long doctrinal articles (*Faith*, *Grace*, *Justification* and the like) give a biblical-theology survey that sits between the commentaries and the systematic theologies |
 | 6. Thinking prompts and method | Virkler, *Hermeneutics*; Hayes & Holladay, *Biblical Exegesis* (3rd ed.); McQuilkin, *Understanding and Applying the Bible*; Doriani, *Getting the Message*; Bauer and Fuhr, *Inductive Bible Study*; Arthur, *How to Study Your Bible*; Olesberg, *The Bible Study Handbook*; Gibson, *Homiletics and Hermeneutics*; Capill, *The Heart Is the Target*; Womack, *No More Boring Bible Study* |
 | Scripture text | `Bibles/`: LSB (2 parts) and ESV Prayer Bible (3 parts). Use these to confirm verse wording in those translations and avoid `[verify wording]` |
+
+### The split whole-Bible commentaries
+
+Three commentaries in `Commentaries/` cover the whole Bible but are split into PDFs by book range. Each part is under 5 MB and extracts cleanly with `fetch`, but the text is far over the connector's response limit, so the result is saved to a file: pull out the `text` field with `jq -r .text` and `grep` for the book or chapter. Open only the part whose range covers the passage.
+
+**The Preacher's Commentary** (Lloyd J. Ogilvie, gen. ed.; Thomas Nelson/Word, 35 vols., NKJV). Folder `The Preachers Commentary/`, files `Preachers_Commentary_Part_<n>_of_9__<first>-<last>_.pdf`. Each biblical book is a volume by a different pastor (for example Stuart Briscoe on Genesis), written as sermonic exposition with outlines, illustrations and application. Each book starts with an Editor's Preface, an Introduction and an outline whose chapter titles name the verse range, for example `3. Disaster in Eden ( 3:1–24 )`. Use it in step 3 for how a preacher handles the passage and in step 6 for application angles.
+
+| Part | Books |
+|---|---|
+| 1 | Genesis–Numbers |
+| 2 | Deuteronomy–2 Samuel |
+| 3 | 1 Kings–Esther |
+| 4 | Job–Psalms |
+| 5 | Proverbs–Isaiah |
+| 6 | Jeremiah–Jonah |
+| 7 | Micah–Luke |
+| 8 | John–Philemon |
+| 9 | 1 Thessalonians–Revelation |
+
+**Believer's Bible Commentary** (William MacDonald, ed. Art Farstad; Thomas Nelson, rev. 2016, NKJV). Folder `The Believers Bible Commentary/`, files `Believers_Bible_Commentary_Part_<n>_of_7__<range>_.pdf`. A one-volume verse-by-verse commentary from a Plymouth Brethren, dispensational writer: plain, devotional and strong on the flow of the text. Each book opens with an introduction (place in the canon, authorship, date, background, theme) and an outline, then the commentary. Note its dispensational reading on prophecy, Israel and the church when it differs from the church's tradition.
+
+| Part | Range |
+|---|---|
+| 1 | Front matter–2 Kings |
+| 2 | 1 Chronicles–Psalms |
+| 3 | Proverbs–Malachi, and the New Testament introduction |
+| 4 | Gospels (Matthew–John) |
+| 5 | Acts–Colossians |
+| 6 | 1 Thessalonians–Revelation |
+| 7 | Supplements: people, places and maps |
+
+**Africa Bible Commentary** (Tokunboh Adeyemo, gen. ed.; WordAlive/Zondervan, 2006; foreword by John Stott). Folder `Africa Bible Commentary/`, files `Africa_Bible_Commentary_Part_<n>_of_3__<range>_.pdf`. A one-volume evangelical commentary by African scholars. Book headings are in capitals on their own line (`GENESIS`); each book ends with the contributor's name and a "Further Reading" list. Short topical articles in capitals (for example `NEW FAMILY RELATIONSHIPS`, `AUTHORITY AND THE BIBLE`) apply the text to issues in African life and are worth checking in steps 5 and 6. It also has essays on the Pentateuch, wisdom literature, the prophets, the intertestamental period and principles of interpretation, and a glossary.
+
+| Part | Range |
+|---|---|
+| 1 | Front matter–Esther (includes the Pentateuch introduction) |
+| 2 | Job–Malachi (includes the intertestamental period) |
+| 3 | New Testament–Glossary |
+
+Cite these like any book, naming the volume's author for The Preacher's Commentary and the contributor for the Africa Bible Commentary: for example, Stuart Briscoe, *Genesis*, The Preacher's Commentary (Nashville: Thomas Nelson). Name the PDF part only in the "Verify Before Preaching" list.
 
 ### The Encyclopedia folder
 
@@ -92,6 +133,7 @@ These series are written primarily for preachers. They engage the text seriously
 | Focus on the Bible | Christian Focus | Expository commentaries for preachers, including Dale Ralph Davis's Old Testament narrative volumes (Joshua, Judges, Samuel, Kings), which are among the most useful for preaching hard narrative. | Paid. Print. |
 | BE Series (Wiersbe) | David C. Cook | Warren Wiersbe's accessible, illustration-rich commentary series. Written in plain English. Better for devotional context and illustration ideas than for technical exegesis. Strong for lay-level explanation. | Paid. Print. Some titles in digital platforms. |
 | Preaching the Word (Crossway) | Crossway | Edited by R. Kent Hughes. Expository sermon commentaries. Excellent for seeing how a skilled preacher has worked through a text. Not verse-by-verse analysis but full sermon-level treatment. | Paid. Print and Crossway website. |
+| The Preacher's Commentary | Thomas Nelson / Word | Lloyd Ogilvie's 35-volume series, one book per volume, each by a working pastor. Sermonic exposition with outlines and illustrations, based on the NKJV. In the pastor's library. | Paid. Print and Logos. |
 | Christ-Centered Exposition (CCE) | B&H Academic | Series designed to help preachers see the gospel thread through every passage. Contributors include David Platt and Tony Merida. Useful for connecting any text back to Christ. | Paid. Print and Logos. |
 
 ---
@@ -104,6 +146,8 @@ These are reference books rather than commentary series. They are used to answer
 |---|---|---|---|
 | IVP Bible Background Commentary: New Testament | IVP Academic | Craig Keener's compact guide to cultural and historical context for every New Testament passage. The single most useful reference for background questions most pastors face. | Paid. Print and digital. |
 | IVP Bible Background Commentary: Old Testament | IVP Academic | Covers cultural, archaeological, and historical context for the Old Testament. Co-authored by John Walton, Victor Matthews, and Mark Chavalas. | Paid. Print and digital. |
+| Believer's Bible Commentary | Thomas Nelson | William MacDonald's one-volume verse-by-verse commentary on the whole Bible. Devotional, plain-spoken and dispensational. In the pastor's library. | Paid. Print and digital. |
+| Africa Bible Commentary | WordAlive / Zondervan | One-volume commentary by about 70 African evangelical scholars, edited by Tokunboh Adeyemo, with topical articles applying Scripture to African life. In the pastor's library. | Paid. Print and digital. |
 | Zondervan Illustrated Bible Backgrounds Commentary | Zondervan | Two separate sets covering Old and New Testaments. Full-color archaeological photos, maps, and cultural notes. Particularly strong for visual learners and teaching series. | Paid. Print and Logos. |
 
 ---
